@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- *** CAMBIA EL TÍTULO AQUÍ *** -->
+  <title>Alicia Boza — Realizadora Multidisciplinaria</title>
+  <!-- *** FUENTES — edita aquí para cambiar tipografías *** -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <canvas class="loader-canvas" id="loader-canvas"></canvas>
+  <!-- *** CAMBIA EL NOMBRE DEL LOADER AQUÍ *** -->
+  <div class="loader-text">Alicia <em>Boza</em></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <!-- *** CAMBIA EL LOGO AQUÍ *** -->
+    <a href="#hero">Alicia <span>Boza</span></a>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menú">
+    <span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#sobre-mi"     class="nav-link">Sobre mí</a></li>
+    <li><a href="#trabajos"     class="nav-link">Trabajos</a></li>
+    <li><a href="#proceso"      class="nav-link">Proceso</a></li>
+    <li><a href="#herramientas" class="nav-link">Herramientas</a></li>
+    <li><a href="#experiencia"  class="nav-link">Experiencia</a></li>
+    <li><a href="#contacto"     class="nav-link">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- ============================================================
+     SECCIÓN 1: HERO — Canvas de pinceladas fauvistas
+============================================================ -->
+<section class="hero" id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-grain"></div>
+  <div class="hero-gradient"></div>
+
+  <!-- Tags verticales a la derecha -->
+  <!-- *** CAMBIA LAS DISCIPLINAS AQUÍ *** -->
+  <div class="hero-tags">
+    <span class="hero-tag">Fotografía</span>
+    <span class="hero-tag">Audiovisual</span>
+    <span class="hero-tag">Diseño</span>
+    <span class="hero-tag">Ilustración</span>
+  </div>
+
+  <!-- Swatches de color Matisse -->
+  <div class="hero-swatches">
+    <div class="swatch swatch-cobalt"  title="Azul cobalto"></div>
+    <div class="swatch swatch-emerald" title="Verde esmeralda"></div>
+    <div class="swatch swatch-carmine" title="Rojo carmín"></div>
+    <div class="swatch swatch-lemon"   title="Amarillo limón"></div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <!-- *** CAMBIA ESTE TEXTO INTRODUCTORIO *** -->
+      <span>Portafolio · Lima, Perú · 2024</span>
+    </div>
+
+    <h1 class="hero-title">
+      <!-- *** CAMBIA EL NOMBRE PRINCIPAL AQUÍ *** -->
+      <span class="line">Alicia</span>
+      <span class="line">Boza</span>
+    </h1>
+
+    <!-- Pincelada SVG animada bajo el nombre -->
+    <div class="hero-brush" aria-hidden="true">
+      <svg width="420" height="28" viewBox="0 0 420 28" fill="none">
+        <path d="M4 20 C80 6, 160 24, 240 14 S340 4, 416 18"
+              stroke="#F0D000" stroke-width="3.5"
+              stroke-linecap="round" fill="none"/>
+        <path d="M4 22 C90 12, 170 26, 260 18 S360 8, 416 20"
+              stroke="#C41230" stroke-width="1.5" opacity="0.4"
+              stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="hero-sub">
+      <!-- *** CAMBIA EL TÍTULO PROFESIONAL AQUÍ *** -->
+      <p class="hero-subtitle">Realizadora Multidisciplinaria</p>
+      <div class="hero-dot"></div>
+      <!-- *** CAMBIA LA DESCRIPCIÓN CORTA AQUÍ *** -->
+      <p class="hero-desc">Fotografía · Diseño · Audiovisual · Ilustración</p>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-wire"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 2: SOBRE MÍ
+============================================================ -->
+<section class="sobre-mi" id="sobre-mi">
+  <div class="sobre-mi-blob"></div>
+  <div class="container">
+    <div class="sobre-mi-grid">
+
+      <!-- Imagen -->
+      <div class="sm-image-wrap" data-reveal>
+        <div class="sm-img-inner">
+          <!-- *** REEMPLAZA CON TU RETRATO: src="images/retrato.jpg" *** -->
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=85" alt="Alicia Boza"/>
+        </div>
+        <!-- *** CAMBIA ESTE TEXTO *** -->
+        <div class="sm-badge">Lima · Perú</div>
+      </div>
+
+      <!-- Texto -->
+      <div class="sm-text">
+        <div class="section-label">02 — Sobre mí</div>
+
+        <h2 class="sm-title" data-reveal>
+          <!-- *** CAMBIA EL TÍTULO *** -->
+          Una mirada,<br/><em>múltiples lenguajes</em>
+        </h2>
+
+        <!-- *** CAMBIA LA BIOGRAFÍA AQUÍ *** -->
+        <div class="sm-bio" data-reveal>
+          <p>
+            Egresada en Dirección de Cine y Televisión, con experiencia en fotografía, grabación, producción y edición de videos para diversos sectores. Mi formación inicial en Diseño Publicitario, con especialización en ilustración, incluye experiencia en la creación de piezas gráficas como revistas, catálogos, dibujos técnicos, material promocional, arte publicitario y diversos proyectos creativos.
+          </p>
+        </div>
+
+        <!-- *** CAMBIA LAS ESPECIALIDADES AQUÍ *** -->
+        <div class="sm-areas" data-reveal>
+          <div class="area-row"><span class="area-n">01</span><span class="area-label">Fotografía Digital & Analógica</span><div class="area-dot"></div></div>
+          <div class="area-row"><span class="area-n">02</span><span class="area-label">Realización Audiovisual</span><div class="area-dot"></div></div>
+          <div class="area-row"><span class="area-n">03</span><span class="area-label">Diseño Gráfico & Empaque</span><div class="area-dot"></div></div>
+          <div class="area-row"><span class="area-n">04</span><span class="area-label">Ilustración</span><div class="area-dot"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3: TRABAJOS
+============================================================ -->
+<section class="trabajos" id="trabajos">
+  <div class="trabajos-bg-text" aria-hidden="true">Obras</div>
+  <div class="container">
+
+    <div class="section-label">03 — Trabajos</div>
+    <h2 class="trabajos-title" data-reveal>
+      Galería de<br/><em>proyectos</em>
+    </h2>
+
+    <!-- FILTROS — *** AGREGA O ELIMINA CATEGORÍAS AQUÍ *** -->
+    <div class="filtros" data-reveal>
+      <button class="filtro-btn active" data-filter="todos">Todos</button>
+      <button class="filtro-btn" data-filter="fotografia-digital">Fotografía Digital</button>
+      <button class="filtro-btn" data-filter="fotografia-corporativa">Corporativa</button>
+      <button class="filtro-btn" data-filter="fotografia-producto">Producto</button>
+      <button class="filtro-btn" data-filter="retrato">Retrato</button>
+      <button class="filtro-btn" data-filter="fotografia-analogica">Analógica</button>
+      <button class="filtro-btn" data-filter="audiovisual">Audiovisual</button>
+      <button class="filtro-btn" data-filter="edicion">Edición</button>
+      <button class="filtro-btn" data-filter="diseno-grafico">Diseño Gráfico</button>
+      <button class="filtro-btn" data-filter="diseno-empaque">Empaque</button>
+      <button class="filtro-btn" data-filter="ilustracion">Ilustración</button>
+    </div>
+
+    <!-- PROYECTOS — *** EDITA CADA TARJETA AQUÍ ***
+         Tamaños: card-7 (grande), card-5 (mediana), card-4 (pequeña), card-6 (mitad)
+         data-category debe coincidir con el filtro -->
+    <div class="proyectos-grid" id="proyectos-grid">
+
+      <!-- P1 -->
+      <div class="proyecto-card card-7" data-category="fotografia-digital" data-reveal>
+        <div class="aspect-wrap">
+          <!-- *** CAMBIA: src="images/proyecto-01.jpg" *** -->
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80" alt="Paisajes Urbanos"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Fotografía Digital</p>
+              <h3 class="proy-title">Paisajes Urbanos</h3>
+              <p class="proy-meta">Lima · 2024 · Fotografía: Alicia Boza</p>
+              <button class="proy-ver" data-proyecto="1">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Digital</div>
+      </div>
+
+      <!-- P2 -->
+      <div class="proyecto-card card-5" data-category="retrato" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80" alt="Retratos de Luz"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Retrato</p>
+              <h3 class="proy-title">Retratos de Luz</h3>
+              <p class="proy-meta">Estudio · 2024</p>
+              <button class="proy-ver" data-proyecto="2">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Retrato</div>
+      </div>
+
+      <!-- P3 -->
+      <div class="proyecto-card card-4" data-category="ilustracion" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=500&q=80" alt="Ilustración Conceptual"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Ilustración</p>
+              <h3 class="proy-title">Ilustración Conceptual</h3>
+              <p class="proy-meta">Editorial · 2022</p>
+              <button class="proy-ver" data-proyecto="6">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Ilustración</div>
+      </div>
+
+      <!-- P4 -->
+      <div class="proyecto-card card-4" data-category="diseno-grafico" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Identidad Editorial"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Diseño Gráfico</p>
+              <h3 class="proy-title">Identidad Editorial</h3>
+              <p class="proy-meta">Revista · 2023</p>
+              <button class="proy-ver" data-proyecto="3">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Diseño</div>
+      </div>
+
+      <!-- P5 -->
+      <div class="proyecto-card card-8" data-category="audiovisual" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1487887235947-a955ef187fea?w=900&q=80" alt="Documental Urbano"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Audiovisual</p>
+              <h3 class="proy-title">Documental Urbano</h3>
+              <p class="proy-meta">Cortometraje · Lima · 2023</p>
+              <button class="proy-ver" data-proyecto="4">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Audiovisual</div>
+      </div>
+
+      <!-- P6 -->
+      <div class="proyecto-card card-6" data-category="fotografia-analogica" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=600&q=80" alt="Película 35mm"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Analógica</p>
+              <h3 class="proy-title">Película 35mm</h3>
+              <p class="proy-meta">Kodak Portra 400 · 2023</p>
+              <button class="proy-ver" data-proyecto="5">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Analógica</div>
+      </div>
+
+      <!-- P7 -->
+      <div class="proyecto-card card-6" data-category="fotografia-corporativa" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&q=80" alt="Corporativo Humano"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Corporativa</p>
+              <h3 class="proy-title">Corporativo Humano</h3>
+              <p class="proy-meta">Lima · 2024</p>
+              <button class="proy-ver" data-proyecto="7">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Corporativa</div>
+      </div>
+
+      <!-- P8 -->
+      <div class="proyecto-card card-5" data-category="diseno-empaque" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="Packaging Artesanal"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Empaque</p>
+              <h3 class="proy-title">Packaging Artesanal</h3>
+              <p class="proy-meta">Branding · 2023</p>
+              <button class="proy-ver" data-proyecto="8">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Empaque</div>
+      </div>
+
+      <!-- P9 -->
+      <div class="proyecto-card card-7" data-category="fotografia-producto" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=80" alt="Still Life Premium"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Producto</p>
+              <h3 class="proy-title">Still Life Premium</h3>
+              <p class="proy-meta">Estudio · 2024</p>
+              <button class="proy-ver" data-proyecto="9">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Producto</div>
+      </div>
+
+      <!-- P10 -->
+      <div class="proyecto-card card-5" data-category="edicion" data-reveal>
+        <div class="aspect-wrap">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80" alt="Post-producción"/>
+          <div class="proyecto-overlay">
+            <div class="proy-info">
+              <p class="proy-cat">Edición</p>
+              <h3 class="proy-title">Post-producción</h3>
+              <p class="proy-meta">Cortometraje · 2023</p>
+              <button class="proy-ver" data-proyecto="10">Ver proyecto <span>→</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="proy-badge">Edición</div>
+      </div>
+
+    </div><!-- fin proyectos-grid -->
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-bg" id="modal-bg"></div>
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close">✕</button>
+    <div class="modal-inner" id="modal-inner"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     SECCIÓN 4: PROCESO
+============================================================ -->
+<section class="proceso" id="proceso">
+  <div class="proceso-accent"></div>
+  <div class="container">
+    <div class="section-label">04 — Proceso</div>
+    <h2 class="proceso-title" data-reveal>El camino<br/><em>creativo</em></h2>
+
+    <div class="proceso-steps">
+
+      <!-- *** CAMBIA LAS ETAPAS DEL PROCESO AQUÍ *** -->
+      <div class="paso" data-reveal>
+        <div class="paso-num">I</div>
+        <div class="paso-text">
+          <h3>Idea</h3>
+          <p>Todo comienza con una pregunta, una emoción o una imagen mental que quiere ser explorada. El punto de partida siempre es auténtico.</p>
+        </div>
+        <div class="paso-img">
+          <!-- *** CAMBIA: src="images/proceso-idea.jpg" *** -->
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=70" alt="Idea"/>
+        </div>
+      </div>
+
+      <div class="paso paso--rev" data-reveal>
+        <div class="paso-num">II</div>
+        <div class="paso-text">
+          <h3>Concepto</h3>
+          <p>La idea toma forma. Definimos estética, paleta, referencias y narrativa visual. El concepto es la columna vertebral del proyecto.</p>
+        </div>
+        <div class="paso-img">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=500&q=70" alt="Concepto"/>
+        </div>
+      </div>
+
+      <div class="paso" data-reveal>
+        <div class="paso-num">III</div>
+        <div class="paso-text">
+          <h3>Desarrollo</h3>
+          <p>Producción, fotografía, filmación, diseño o ilustración. La ejecución técnica al servicio de la visión artística.</p>
+        </div>
+        <div class="paso-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=70" alt="Desarrollo"/>
+        </div>
+      </div>
+
+      <div class="paso paso--rev" data-reveal>
+        <div class="paso-num">IV</div>
+        <div class="paso-text">
+          <h3>Resultado</h3>
+          <p>La pieza final. Un lenguaje visual construido desde la intención. No una imagen, sino una experiencia completa.</p>
+        </div>
+        <div class="paso-img">
+          <img src="https://images.unsplash.com/photo-1487887235947-a955ef187fea?w=500&q=70" alt="Resultado"/>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 5: HERRAMIENTAS
+============================================================ -->
+<section class="herramientas" id="herramientas">
+  <div class="herramientas-bg"></div>
+  <div class="container">
+    <div class="section-label">05 — Herramientas</div>
+    <h2 class="herramientas-title" data-reveal>El kit<br/><em>creativo</em></h2>
+
+    <!-- *** CAMBIA LAS HERRAMIENTAS Y PORCENTAJES AQUÍ ***
+         data-color: color de acento de cada tarjeta
+         data-level: porcentaje de la barra (0-100) -->
+    <div class="tools-grid" data-reveal>
+      <div class="tool-card" style="--tool-color:#31A8FF">
+        <div class="tool-abbr">Ps</div>
+        <div class="tool-name">Photoshop</div>
+        <div class="tool-desc">Retoque y composición fotográfica</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="95"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#FF9A00">
+        <div class="tool-abbr">Ai</div>
+        <div class="tool-name">Illustrator</div>
+        <div class="tool-desc">Diseño vectorial e ilustración</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="90"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#5AB0FF">
+        <div class="tool-abbr">Lr</div>
+        <div class="tool-name">Lightroom</div>
+        <div class="tool-desc">Edición y catalogación fotográfica</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="95"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#9999FF">
+        <div class="tool-abbr">Pr</div>
+        <div class="tool-name">Premiere Pro</div>
+        <div class="tool-desc">Edición de video profesional</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="85"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#9999FF">
+        <div class="tool-abbr">Ae</div>
+        <div class="tool-name">After Effects</div>
+        <div class="tool-desc">Motion graphics y efectos</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="75"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#E8C48E">
+        <div class="tool-abbr">Da</div>
+        <div class="tool-name">DaVinci Resolve</div>
+        <div class="tool-desc">Colorización y color grading</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="80"></div></div>
+      </div>
+      <div class="tool-card" style="--tool-color:#F24E1E">
+        <div class="tool-abbr">Fg</div>
+        <div class="tool-name">Figma</div>
+        <div class="tool-desc">Diseño UI y prototipado</div>
+        <div class="tool-bar"><div class="tool-fill" data-level="70"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 6: EXPERIENCIA
+============================================================ -->
+<section class="experiencia" id="experiencia">
+  <div class="exp-blob"></div>
+  <div class="container">
+    <div class="section-label">06 — Experiencia</div>
+    <h2 class="exp-title" data-reveal>Trayectoria<br/><em>profesional</em></h2>
+
+    <!-- *** CAMBIA LOS ITEMS DE EXPERIENCIA AQUÍ *** -->
+    <div class="timeline">
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-date"><span>2024</span></div>
+        <div class="tl-content">
+          <h3>Realizadora Audiovisual Independiente</h3>
+          <h4>Proyectos propios y colaboraciones</h4>
+          <p>Dirección, producción y edición de proyectos audiovisuales para marcas, organizaciones culturales y proyectos personales.</p>
+          <div class="tl-tags"><span>Dirección</span><span>Producción</span><span>Edición</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-date"><span>2022 — 2024</span></div>
+        <div class="tl-content">
+          <h3>Fotógrafa Profesional</h3>
+          <h4>Freelance — Lima, Perú</h4>
+          <p>Fotografía corporativa, de producto, retrato y eventos para diversas empresas y marcas del sector privado.</p>
+          <div class="tl-tags"><span>Fotografía</span><span>Retoque</span><span>Dirección de arte</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-date"><span>2020 — 2022</span></div>
+        <div class="tl-content">
+          <h3>Diseñadora Gráfica</h3>
+          <h4>Agencia Creativa — Lima</h4>
+          <p>Creación de identidades visuales, material gráfico impreso y digital, ilustraciones y diseño editorial para clientes nacionales e internacionales.</p>
+          <div class="tl-tags"><span>Diseño</span><span>Ilustración</span><span>Editorial</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-date"><span>2018 — 2020</span></div>
+        <div class="tl-content">
+          <h3>Formación Profesional</h3>
+          <h4>Dirección de Cine y Televisión</h4>
+          <p>Egresada en Dirección de Cine y Televisión. Formación inicial en Diseño Publicitario con especialización en ilustración.</p>
+          <div class="tl-tags"><span>Cine</span><span>Televisión</span><span>Diseño Publicitario</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 7: CONTACTO
+============================================================ -->
+<section class="contacto" id="contacto">
+  <div class="contacto-paint"></div>
+  <div class="container">
+    <div class="section-label">07 — Contacto</div>
+    <div class="contacto-grid">
+
+      <div class="contacto-info">
+        <h2 class="contacto-title" data-reveal>
+          <!-- *** CAMBIA ESTE TEXTO *** -->
+          Creemos imágenes,<br/><em>ideas y proyectos.</em>
+        </h2>
+        <p class="contacto-desc" data-reveal>
+          ¿Tienes un proyecto en mente? Me encantaría escucharlo. Trabajemos juntos.
+        </p>
+
+        <!-- *** CAMBIA TUS DATOS DE CONTACTO AQUÍ *** -->
+        <div class="contacto-links" data-reveal>
+          <!-- *** CAMBIA EL CORREO *** -->
+          <a href="mailto:alicia@ejemplo.com" class="c-link">
+            <span class="cl-label">Email</span>
+            <span class="cl-val">alicia@ejemplo.com</span>
+          </a>
+          <!-- *** CAMBIA INSTAGRAM *** -->
+          <a href="https://instagram.com/" target="_blank" class="c-link">
+            <span class="cl-label">Instagram</span>
+            <span class="cl-val">@aliciaboza</span>
+          </a>
+          <!-- *** CAMBIA LINKEDIN *** -->
+          <a href="https://linkedin.com/" target="_blank" class="c-link">
+            <span class="cl-label">LinkedIn</span>
+            <span class="cl-val">Alicia Boza</span>
+          </a>
+          <!-- *** CAMBIA BEHANCE *** -->
+          <a href="https://behance.net/" target="_blank" class="c-link">
+            <span class="cl-label">Behance</span>
+            <span class="cl-val">aliciaboza</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- FORMULARIO
+           *** Para recibir emails reales, usa Formspree:
+               agrega action="https://formspree.io/f/TUCODIGO" method="POST" al form *** -->
+      <div class="form-wrap" data-reveal>
+        <form id="contacto-form" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="tipo">Tipo de proyecto</label>
+            <select id="tipo" name="tipo">
+              <option value="">Selecciona una categoría</option>
+              <option>Fotografía</option>
+              <option>Realización Audiovisual</option>
+              <option>Diseño Gráfico</option>
+              <option>Ilustración</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <span>Enviar mensaje</span>
+            <span class="form-arrow">→</span>
+          </button>
+          <p class="form-ok" id="form-ok">¡Mensaje enviado! Pronto estaré en contacto.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <!-- *** CAMBIA EL COPYRIGHT AQUÍ *** -->
+  <p class="footer-copy">© 2024 Alicia Boza — Todos los derechos reservados</p>
+  <a href="#hero" class="footer-top">Volver al inicio ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
